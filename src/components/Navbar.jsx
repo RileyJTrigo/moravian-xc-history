@@ -1,14 +1,18 @@
 
+import { Link } from "react-router-dom";
+
 function Navbar() {
   return (
     <nav>
-      <h2>The Running Years</h2>
+      <h2>
+        <Link to="/">The Running Years</Link>
+      </h2>
 
       <div>
-        <a href="#">Home</a>
-        <a href="#">Timeline</a>
-        <a href="#">Seasons</a>
-        <a href="#">Archive</a>
+        <Link to="/">Home</Link>
+        <Link to="/timeline">Timeline</Link>
+        <Link to="/seasons">Seasons</Link>
+        <Link to="/archive">Archive</Link>
       </div>
     </nav>
   );
