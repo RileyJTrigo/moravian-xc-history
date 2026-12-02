@@ -1,18 +1,15 @@
 
+import Navbar from "./components/Navbar";
+import SeasonPage from "./pages/SeasonPage";
+import seasons from "./data/seasons";
+
 function App() {
+  const firstSeason = seasons[0];
+
   return (
     <div>
       <header>
-        <nav>
-          <h2>The Running Years</h2>
-
-          <div>
-            <a href="#">Home</a>
-            <a href="#">Timeline</a>
-            <a href="#">Seasons</a>
-            <a href="#">Archive</a>
-          </div>
-        </nav>
+        <Navbar />
       </header>
 
       <main>
@@ -32,9 +29,9 @@ function App() {
             through the newspaper coverage that documented
             generations of runners, coaches, and competition.
           </p>
-
-          <button>Explore the History</button>
         </section>
+
+        <SeasonPage season={firstSeason} />
       </main>
     </div>
   );
