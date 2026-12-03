@@ -1,6 +1,40 @@
 
+import { useEffect, useState } from "react";
+
 function ArticleModal({ article, onClose }) {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  // Reset to the first image whenever a new article is opened.
+  useEffect(() => {
+    setCurrentImageIndex(0);
+  }, [article]);
+
+  // Close the modal when Escape is pressed.
+  useEffect(() => {
+    function handleKeyDown(event) {
+      if (event.key === "Escape") {
+        onClose();
+      }
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [onClose]);
+
   if (!article) return null;
+
+  const images = article.images;
+
+  function handlePrevious() {
+    setCurrentImageIndex((current) => current - 1);
+  }
+
+  function handleNext() {
+    setCurrentImageIndex((current) => current + 1);
+  }
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -19,9 +53,33 @@ function ArticleModal({ article, onClose }) {
         <h2>{article.title}</h2>
 
         <img
-          src={article.image}
-          alt={`Newspaper clipping: ${article.title}`}
+          src={images[currentImageIndex]}
+          alt={`Newspaper clipping: ${article.title}, page ${
+            currentImageIndex + 1
+          }`}
         />
+
+        {images.length > 1 && (
+          <div className="image-navigation">
+            <button
+              onClick={handlePrevious}
+              disabled={currentImageIndex === 0}
+            >
+              ← Previous
+            </button>
+
+            <p>
+              Page {currentImageIndex + 1} of {images.length}
+            </p>
+
+            <button
+              onClick={handleNext}
+              disabled={currentImageIndex === images.length - 1}
+            >
+              Next →
+            </button>
+          </div>
+        )}
 
         {article.transcription && (
           <div className="transcription">

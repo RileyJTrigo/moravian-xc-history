@@ -3,7 +3,7 @@ function HomePage() {
   return (
     <section className="hero">
       <p className="eyebrow">THE HISTORY OF MORAVIAN CROSS COUNTRY</p>
-      <h1>The Running Years</h1>
+      <h1>The Moravian Hounds</h1>
       <p className="subtitle">
         More than six decades of miles, meets, and memories.
       </p>

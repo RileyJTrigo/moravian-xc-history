@@ -4,7 +4,7 @@ function ArticleCard({ article, onRead }) {
     <article className="article-card">
       <div className="article-image">
         <img
-          src={article.image}
+          src={article.images[0]}
           alt={`Newspaper clipping: ${article.title}`}
         />
       </div>
