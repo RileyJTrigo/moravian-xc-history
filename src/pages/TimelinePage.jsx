@@ -29,12 +29,6 @@ function TimelinePage() {
                 <li key={index}>{milestone}</li>
                 ))}
             </ul>
-            <Link
-            to={`/seasons/${entry.year}`}
-            className="timeline-link"
-            >
-            Explore the {entry.year} Season →
-            </Link>
             </article>
         ))}
         </div>
