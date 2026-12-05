@@ -1,6 +1,5 @@
 
-const seasons = [
-  {
+const season1957 = {
     year: 1957,
     title: "The Beginning",
     subtitle: "The introduction of collegiate cross country at Moravian",
@@ -178,7 +177,6 @@ Coach Calvo who ended his season with a 4-2 record has named 26 award winners. T
 Players who will receive sweaters should report to the athletic. office immediately for instructions for measurements. Hats and. Dogs are in the athletic office and can be picked up there. Blankets will be awarded at the Athletic Banquet in spring.`,
       },
     ],
-  },
-];
+  }
 
-export default seasons;
+export default season1957;

@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
@@ -7,8 +6,6 @@ import TimelinePage from "./pages/TimelinePage";
 import SeasonPage from "./pages/SeasonPage";
 import ArchivePage from "./pages/ArchivePage";
 import SeasonsPage from "./pages/SeasonsPage";
-
-import seasons from "./data/seasons";
 
 function App() {
   return (

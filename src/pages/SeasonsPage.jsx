@@ -1,6 +1,6 @@
 
 import { Link } from "react-router-dom";
-import seasons from "../data/seasons";
+import seasons from "../data/seasons/index.js";
 
 function SeasonsPage() {
   return (

@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 
 import ArticleCard from "../components/ArticleCard";
 import ArticleModal from "../components/ArticleModal";
-import seasons from "../data/seasons";
+import seasons from "../data/seasons/index.js";
 
 function SeasonPage() {
   const { year } = useParams();

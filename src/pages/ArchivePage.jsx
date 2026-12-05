@@ -1,5 +1,5 @@
 import { useState } from "react";
-import seasons from "../data/seasons";
+import seasons from "../data/seasons/index.js";
 import ArticleCard from "../components/ArticleCard";
 import ArticleModal from "../components/ArticleModal";
 function ArchivePage() {
